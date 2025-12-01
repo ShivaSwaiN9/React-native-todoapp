@@ -2,6 +2,22 @@
 
 A modern, feature-rich Todo application built with React Native, featuring a beautiful UI, JWT authentication, and comprehensive task management capabilities.
 
+## 📸 Screenshots
+
+App screenshots are located in `src/assets/screens/`:
+
+### Login Screen
+![Login Screen](src/assets/screens/Login.png)
+
+### Dashboard Screen
+![Dashboard Screen](src/assets/screens/Dashboard.png)
+
+### Dashboard with Swipe Actions
+![Dashboard Swipe](src/assets/screens/DahboardSwipe.png)
+
+### Profile Screen
+![Profile Screen](src/assets/screens/Profile.png)
+
 ## 🚀 Features
 
 ### Authentication
