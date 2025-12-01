@@ -6,17 +6,26 @@ A modern, feature-rich Todo application built with React Native, featuring a bea
 
 App screenshots are located in `src/assets/screens/`:
 
-### Login Screen
-![Login Screen](src/assets/screens/Login.png)
-
-### Dashboard Screen
-![Dashboard Screen](src/assets/screens/Dashboard.png)
-
-### Dashboard with Swipe Actions
-![Dashboard Swipe](src/assets/screens/DahboardSwipe.png)
-
-### Profile Screen
-![Profile Screen](src/assets/screens/Profile.png)
+<table>
+  <tr>
+    <td align="center">
+      <b>Login Screen</b><br/>
+      <img src="src/assets/screens/Login.png" width="200"/>
+    </td>
+    <td align="center">
+      <b>Dashboard</b><br/>
+      <img src="src/assets/screens/Dashboard.png" width="200"/>
+    </td>
+    <td align="center">
+      <b>Dashboard Swipe</b><br/>
+      <img src="src/assets/screens/DahboardSwipe.png" width="200"/>
+    </td>
+    <td align="center">
+      <b>Profile</b><br/>
+      <img src="src/assets/screens/Profile.png" width="200"/>
+    </td>
+  </tr>
+</table>
 
 ## 🚀 Features
 
